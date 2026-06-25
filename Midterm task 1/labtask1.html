@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <h1>Library Membership Registration Form</h1>
+<form action="#" method="post">
+<!-- Personal Information -->
+<fieldset>
+  <legend>personal information</legend>
+  <label for="fname"> First Name: </label>
+  <input type="text" name="fname" id="fname" required>
+  <br></br>
+  
+  <label for="lname"> Membership ID:: </label>
+  <input type="text" name="lname" id="lname" required>
+  <br></br>
+
+       <label for="email"> Email: </label>
+        <input type="email" name="email" id="email" required>
+        <br></br>
+  
+        <label for="phone"> Phone: </label>
+        <input type="tel" name="phone" id="phone" required>
+        <br></br>
+ 
+        <label for="dob"> date of Birth: </label>
+        <input type="date" name="dob" id="dob" required>
+        <br></br>
+          
+        Gender:
+        <input type="radio" name="gender" id="male" value="Male" >
+        <label for="male"> Male</label>
+ 
+        <input type="radio" name="gender" id="female" value="Female" >
+        <label for="female">Female</label>
+ 
+        <input type="radio" name="gender" id="others" value="Others" >
+        <label for="others">others</label>
+ 
+        </fieldset>
+
+        <br>
+        
+        <fieldset>
+          <legend>Academic information</legend>
+          
+        <label for="Membership type"> membershiptype: </label>
+        <select name="Membership type" id="membershiptype">
+            <option value="">Select membershiptype</option>
+            <option value="Student "> Student</option>
+            <option value="Faculty "> Faculty</option>
+            <option value="Researcher "> Researcher</option>
+             <option value="General Member"> General Member</option>
+            </select>
+        <br></br>
+
+            <label for="Preferred Library Section"> Preferred Library Section: </label>
+        <select name="Preferred Library Section" id="Preferred Library Section">
+            <option value="Science and Technology">Science and Technology</option>
+            <option value="Literature ">Literature</option>
+            <option value="Business Studies "> Business Studies</option>
+            <option value="History">History</option>
+             <option value="Arts and Culture">Arts and Culture</option>
+        
+            </select>
+        <br></br>
+ 
+    
+        </fieldset>
+
+        <br>
+
+        <!-- Reading Preferences -->
+        <fieldset>
+            <legend>Reading Preferences</legend>
+
+            <label>Select Favorite Book Categories:</label><br>
+
+            <input type="checkbox" id="fiction" name="category" value="Fiction">
+            <label for="fiction">Fiction</label><br>
+
+            <input type="checkbox" id="nonfiction" name="category" value="Non-Fiction">
+            <label for="nonfiction">Non-Fiction</label><br>
+
+            <input type="checkbox" id="science" name="category" value="Science">
+            <label for="science">Science</label><br>
+
+            <input type="checkbox" id="technology" name="category" value="Technology">
+            <label for="technology">Technology</label><br>
+
+            <input type="checkbox" id="biography" name="category" value="Biography">
+            <label for="biography">Biography</label><br>
+
+            <input type="checkbox" id="history" name="category" value="History">
+            <label for="history">History</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Library Services -->
+        <fieldset>
+            <legend>Library Services</legend>
+
+            <label>Select Services You Want to Use:</label><br>
+
+            <input type="checkbox" id="borrow" name="service" value="Book Borrowing">
+            <label for="borrow">Book Borrowing</label><br>
+
+            <input type="checkbox" id="digital" name="service" value="Digital Library Access">
+            <label for="digital">Digital Library Access</label><br>
+
+            <input type="checkbox" id="readingroom" name="service" value="Reading Room">
+            <label for="readingroom">Reading Room</label><br>
+
+            <input type="checkbox" id="research" name="service" value="Research Assistance">
+            <label for="research">Research Assistance</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Additional Information -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            
+            <label>Current Address:</label>
+            <br></br>
+            <textarea name="Current Address" cols="50" rows="5"></textarea>
+            <br></br>
+               
+            <label>Emergency Contact Number:</label>
+            <br></br>
+            <textarea name="Emergency Contact Number:" cols="50" rows="5"></textarea>
+            <br></br>
+
+            <label>Reason for Joining the Library:</label>
+            <br></br>
+            <textarea name="Reason for Joining the Library:" cols="50" rows="5"></textarea>
+            <br></br>
+
+
+            <label>Suggestions for Library Improvement:</label>
+            <br></br>
+            <textarea name="Suggestions for Library Improvement:" cols="50" rows="5"></textarea>
+            <br></br>
+            
+
+        </fieldset>
+
+        <br>
+
+        <!-- Buttons -->
+        <input type="submit" name="submit">
+        <input type="Reset" name="Reset">
+    </form>
+
+</body>
+</html>
+
